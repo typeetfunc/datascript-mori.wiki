@@ -1,0 +1,42 @@
+<table>
+  <thead>
+    <th>Name of function in CLJS</th>
+    <th>Name of function in JS</th>
+  </thead>
+<tbody>
+<tr><td>q</td><td>q</td></tr>
+<tr><td>entity</td><td>entity</td></tr>
+<tr><td>entity-db</td><td>entity_db</td></tr>
+<tr><td>datom</td><td>datom</td></tr>
+<tr><td>pull</td><td>pull</td></tr>
+<tr><td>pull-many</td><td>pull_many</td></tr>
+<tr><td>touch</td><td>touch</td></tr>
+<tr><td>empty-db</td><td>empty_db</td></tr>
+<tr><td>init-db</td><td>init_db</td></tr>
+<tr><td>datom?</td><td>datom_QMARK_</td></tr>
+<tr><td>db?</td><td>db_QMARK_</td></tr>
+<tr><td>is-filtered</td><td>is_filtered</td></tr>
+<tr><td>filter</td><td>filter</td></tr>
+<tr><td>with</td><td>with</td></tr>
+<tr><td>db-with</td><td>db_with</td></tr>
+<tr><td>datoms</td><td>datoms</td></tr>
+<tr><td>seek-datoms</td><td>seek_datoms</td></tr>
+<tr><td>index-range</td><td>index_range</td></tr>
+<tr><td>entid</td><td>entid</td></tr>
+<tr><td>conn?</td><td>conn_QMARK_</td></tr>
+<tr><td>conn-from-db</td><td>conn_from_db</td></tr>
+<tr><td>conn-from-datoms</td><td>conn_from_datoms</td></tr>
+<tr><td>create-conn</td><td>create_conn</td></tr>
+<tr><td>transact!</td><td>transact_BANG_</td></tr>
+<tr><td>reset-conn!</td><td>reset-conn_BANG_</td></tr>
+<tr><td>listen!</td><td>listen_BANG_</td></tr>
+<tr><td>unlisten!</td><td>unlisten_BANG_</td></tr>
+<tr><td>tempid</td><td>tempid</td></tr>
+<tr><td>resolve-tempid</td><td>resolve_tempid</td></tr>
+<tr><td>db</td><td>db</td></tr>
+<tr><td>transact</td><td>transact</td></tr>
+<tr><td>transact-async</td><td>transact_async</td></tr>
+<tr><td>squuid</td><td>squuid</td></tr>
+<tr><td>squuid-time-millis</td><td>squuid_time_millis</td></tr>
+</tbody>
+</table>
