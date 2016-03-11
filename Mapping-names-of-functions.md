@@ -17,7 +17,7 @@
 <tr><td>db?</td><td>db_QMARK_</td></tr>
 <tr><td>is-filtered</td><td>is_filtered</td></tr>
 <tr><td>filter</td><td>filter</td></tr>
-<tr><td>with</td><td>with</td></tr>
+<tr><td>with</td><td>with$</td></tr>
 <tr><td>db-with</td><td>db_with</td></tr>
 <tr><td>datoms</td><td>datoms</td></tr>
 <tr><td>seek-datoms</td><td>seek_datoms</td></tr>
